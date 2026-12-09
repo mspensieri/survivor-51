@@ -550,7 +550,7 @@ export const weeks: Array<Week> = [
       [RuleSet.STANDARD]: { survival: 2, votes: 2 },
     },
     JELLY: {
-      [RuleSet.STANDARD]: { survival: 2 , votes:2},
+      [RuleSet.STANDARD]: { survival: 2, votes: 2 },
     },
     MAGGIE: {
       [RuleSet.STANDARD]: { survival: 1, placement: 2 },
@@ -560,6 +560,36 @@ export const weeks: Array<Week> = [
     },
     SHARONDA: {
       [RuleSet.STANDARD]: { survival: 2, votes: 2 },
+    },
+  },
+  {
+    eliminated: [],
+    jury: [CRISTIAN],
+    AN: {
+      [RuleSet.STANDARD]: { survival: 1, votes: 1 },
+    },
+    CRISTIAN: {
+      [RuleSet.STANDARD]: { survival: 1, placement: 2 },
+    },
+    DEVIN: {
+      [RuleSet.STANDARD]: { survival: 1 },
+    },
+    ERIC: {
+      [RuleSet.STANDARD]: { survival: 1 },
+    },
+    JELLY: {
+      [RuleSet.STANDARD]: { survival: 1, votes: 1 },
+    },
+    MIKE: {
+      [RuleSet.STANDARD]: { survival: 1, votes: 1 },
+    },
+    SHARONDA: {
+      [RuleSet.STANDARD]: {
+        survival: 1,
+        individualImmunity: 2,
+        advantage: 1,
+        votes: 1,
+      },
     },
   },
 ];
