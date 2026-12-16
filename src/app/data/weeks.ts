@@ -592,4 +592,28 @@ export const weeks: Array<Week> = [
       },
     },
   },
+  {
+    eliminated: [],
+    jury: [AN],
+    AN: {
+      [RuleSet.STANDARD]: { survival: 1, placement: 2 },
+    },
+    DEVIN: {
+      [RuleSet.STANDARD]: { survival: 1 },
+    },
+    ERIC: {
+      [RuleSet.STANDARD]: { survival: 1, votes: 1 },
+    },
+    JELLY: {
+      [RuleSet.STANDARD]: { survival: 1, votes: 1 },
+    },
+    MIKE: {
+      [RuleSet.STANDARD]: { survival: 1, votes: 1, individualImmunity: 2 },
+    },
+    SHARONDA: {
+      [RuleSet.STANDARD]: {
+        survival: 1, votes: 1
+      },
+    },
+  },
 ];
